@@ -137,7 +137,7 @@ Projects I have contributed to:
 | Project | My Contribution | Link |
 |---------|-------------------|------|
 | `Trimify - Free Link Shortener` | I am the founder and developer of Trimify | [View](https://github.com/codeforgecorp-dev/trimify.git) |
-| `OWNER/CONTRIB_REPO_2` | Short description of what you did | [View](https://github.com/OWNER/CONTRIB_REPO_2) |
+| `Lucky Drawer` | Founder and Developer of this tool. | [View](https://github.com/codeforgecorp-dev/lucky-drawer.git) |
 | `ORG/CONTRIB_REPO_3` | Short description of what you did | [View](https://github.com/ORG/CONTRIB_REPO_3) |
 
 <div align="center">
