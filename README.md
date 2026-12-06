@@ -83,16 +83,16 @@ I'm **Zain Ul Abdeen**, a **Full Stack Web Developer** who loves building fast, 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=websiteProfessional&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=websiteProfessional&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=websiteProfessional&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=websiteProfessional&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
@@ -104,7 +104,7 @@ Check out all of my repositories here 👇
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+<a href="https://github.com/websiteProfessional?tab=repositories">
   <img src="https://img.shields.io/badge/📂%20View%20All%20My%20Repositories-0ea5e9?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -114,17 +114,17 @@ Check out all of my repositories here 👇
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME/REPO_NAME_1">
+<a href="https://github.com/websiteProfessional/REPO_NAME_1">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_NAME_1&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/YOUR_USERNAME/REPO_NAME_2">
+<a href="https://github.com/websiteProfessional/REPO_NAME_2">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_NAME_2&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/YOUR_USERNAME/REPO_NAME_3">
+<a href="https://github.com/websiteProfessional/REPO_NAME_3">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_NAME_3&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/YOUR_USERNAME/REPO_NAME_4">
+<a href="https://github.com/websiteProfessional/REPO_NAME_4">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_NAME_4&theme=tokyonight&hide_border=true" />
 </a>
 
@@ -142,7 +142,7 @@ Projects I have contributed to:
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3AYOUR_USERNAME+is%3Amerged">
+<a href="https://github.com/pulls?q=is%3Apr+author%3AwebsiteProfessional+is%3Amerged">
   <img src="https://img.shields.io/badge/🔀%20All%20My%20Merged%20Pull%20Requests-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
