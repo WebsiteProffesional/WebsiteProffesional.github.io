@@ -136,7 +136,7 @@ Projects I have contributed to:
 
 | Project | My Contribution | Link |
 |---------|-------------------|------|
-| `OWNER/CONTRIB_REPO_1` | Short description of what you did | [View](https://github.com/OWNER/CONTRIB_REPO_1) |
+| `Trimify - Free Link Shortener` | I am the founder and developer of Trimify | [View](https://github.com/codeforgecorp-dev/trimify.git) |
 | `OWNER/CONTRIB_REPO_2` | Short description of what you did | [View](https://github.com/OWNER/CONTRIB_REPO_2) |
 | `ORG/CONTRIB_REPO_3` | Short description of what you did | [View](https://github.com/ORG/CONTRIB_REPO_3) |
 
