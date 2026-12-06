@@ -1,4 +1,4 @@
-<!-- ⚠️ इस फाइल में हर जगह YOUR_USERNAME को अपने GitHub username से बदल दें -->
+<!-- NOTE: Replace every YOUR_USERNAME in this file with your GitHub username -->
 
 <!-- ===== ANIMATED HEADER ===== -->
 <div align="center">
@@ -22,23 +22,32 @@
 
 ```js
 const developer = {
-  name: "YOUR NAME",
+  name: "Zain Ul Abdeen",
   role: "Full Stack Web Developer",
+  languages: ["JavaScript", "Python", "C"],
   mainStack: ["Next.js", "React", "Node.js", "MongoDB"],
   currentlyLearning: ["Advanced Next.js patterns", "System design"],
-  funFact: "Mujhe clean UI aur smooth animations bahut pasand hain 😄",
+  funFact: "I love clean UIs and smooth animations 😄",
   openTo: "Freelance projects & collaborations 🤝",
 };
 ```
 
-- 🔭 Main modern web apps banata hoon, mostly **Next.js** ke saath
-- 🎨 Frontend se backend tak, poora product end-to-end build karta hoon
-- 🌱 Hamesha kuch naya seekhta rehta hoon
-- 📫 Mujhse contact karein: neeche diye links se
+- 👋 Hi, I'm **Zain Ul Abdeen**
+- 🔭 I build modern web apps, mostly with **Next.js**
+- 🐍 I also have experience with **Python** and **C**
+- 🎨 I build complete products end-to-end, from frontend to backend
+- 🌱 Always learning something new
+- 📫 Reach me through the links at the bottom of this page
 
 ---
 
 ## 🛠️ Tech Stack
+
+### 💬 Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,python,c&theme=dark" alt="languages" />
+</p>
 
 ### 🎨 Frontend
 
@@ -101,7 +110,7 @@ const developer = {
 
 ## 🚀 My Projects
 
-Mere sabhi repositories yahan dekhein 👇
+Check out all of my repositories here 👇
 
 <div align="center">
 
@@ -127,6 +136,34 @@ Mere sabhi repositories yahan dekhein 👇
 </a>
 <a href="https://github.com/YOUR_USERNAME/REPO_NAME_4">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_NAME_4&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+### 🧩 Open Source Contributions
+
+Projects I have contributed to:
+
+| Project | My Contribution | Link |
+|---------|-------------------|------|
+| `OWNER/CONTRIB_REPO_1` | Short description of what you did | [View](https://github.com/OWNER/CONTRIB_REPO_1) |
+| `OWNER/CONTRIB_REPO_2` | Short description of what you did | [View](https://github.com/OWNER/CONTRIB_REPO_2) |
+| `ORG/CONTRIB_REPO_3` | Short description of what you did | [View](https://github.com/ORG/CONTRIB_REPO_3) |
+
+<div align="center">
+
+<a href="https://github.com/pulls?q=is%3Apr+author%3AYOUR_USERNAME+is%3Amerged">
+  <img src="https://img.shields.io/badge/🔀%20All%20My%20Merged%20Pull%20Requests-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+### 🗃️ Older Work
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME?tab=repositories&sort=created&direction=asc">
+  <img src="https://img.shields.io/badge/📜%20Older%20Repositories-64748b?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
