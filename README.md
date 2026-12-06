@@ -20,23 +20,13 @@
 
 ## 👨‍💻 About Me
 
-```js
-const developer = {
-  name: "Zain Ul Abdeen",
-  role: "Full Stack Web Developer",
-  languages: ["JavaScript", "Python", "C"],
-  mainStack: ["Next.js", "React", "Node.js", "MongoDB"],
-  currentlyLearning: ["Advanced Next.js patterns", "System design"],
-  funFact: "I love clean UIs and smooth animations 😄",
-  openTo: "Freelance projects & collaborations 🤝",
-};
-```
+I'm **Zain Ul Abdeen**, a **Full Stack Web Developer** who loves building fast, clean and modern web applications, from the frontend all the way to the backend.
 
-- 👋 Hi, I'm **Zain Ul Abdeen**
-- 🔭 I build modern web apps, mostly with **Next.js**
+- 🔭 I build modern web apps, mostly with **Next.js**, React and Node.js
 - 🐍 I also have experience with **Python** and **C**
-- 🎨 I build complete products end-to-end, from frontend to backend
-- 🌱 Always learning something new
+- 🎨 I love clean UIs and smooth animations
+- 🌱 Currently learning advanced Next.js patterns and system design
+- 🤝 Open to freelance projects and collaborations
 - 📫 Reach me through the links at the bottom of this page
 
 ---
